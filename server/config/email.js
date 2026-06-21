@@ -1,5 +1,6 @@
 import nodemailer from "nodemailer";
-
+import dns from "dns"
+dns.setDefaultResultOrder('ipv4first');
 // ─────────────────────────────────────────────
 // Creates a reusable "transporter" object that sends emails
 // using your Gmail account + an App Password (not your real password)
@@ -16,6 +17,7 @@ const transporter = nodemailer.createTransport({
     user: process.env.EMAIL_USER,
     pass: process.env.EMAIL_PASS,
   },
+   family: 4,
   connectionTimeout: 10000
 });
 
