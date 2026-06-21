@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN portfolio — deployed as a single Render web service (Express serves the React build).",
+  "scripts": {
+    "install:server": "npm install --prefix server",
+    "install:client": "npm install --prefix client",
+    "build:client": "npm run build --prefix client",
+    "render-build": "npm run install:server && npm run install:client && npm run build:client",
+    "start": "npm run start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run start --prefix client"
+  }
+}
